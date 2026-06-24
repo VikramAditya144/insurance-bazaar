@@ -202,7 +202,7 @@ export function Comparison() {
   const product = PRODUCTS.find((p) => p.key === active)!;
 
   return (
-    <section id="compare" className="relative py-24 sm:py-32">
+    <section id="compare" className="relative py-16 sm:py-24 lg:py-32">
       <div
         aria-hidden
         className="absolute inset-x-0 top-0 h-px hairline"
@@ -221,8 +221,8 @@ export function Comparison() {
 
         {/* Product switcher */}
         <LayoutGroup>
-          <div className="mt-12 flex justify-center">
-            <div className="inline-flex flex-wrap items-center gap-1 rounded-full bg-canvas border border-black/[0.06] p-1 shadow-soft">
+          <div className="mt-10 sm:mt-12 flex justify-center px-2">
+            <div className="inline-flex flex-wrap justify-center items-center gap-1 rounded-3xl sm:rounded-full bg-canvas border border-black/[0.06] p-1 shadow-soft max-w-full">
               {PRODUCTS.map((p) => {
                 const isActive = active === p.key;
                 return (
@@ -230,7 +230,7 @@ export function Comparison() {
                     key={p.key}
                     onClick={() => setActive(p.key)}
                     className={clsx(
-                      "relative rounded-full px-4 sm:px-5 h-10 text-[13.5px] font-medium tracking-tight transition-colors focus-ring",
+                      "relative rounded-full px-3 sm:px-5 h-9 sm:h-10 text-[12.5px] sm:text-[13.5px] font-medium tracking-tight transition-colors focus-ring",
                       isActive ? "text-white" : "text-trust/70 hover:text-trust",
                     )}
                     aria-pressed={isActive}
@@ -257,18 +257,18 @@ export function Comparison() {
         {/* Comparison panel */}
         <div className="mt-10 relative">
           <div className="relative rounded-[28px] border border-black/[0.06] bg-white shadow-card overflow-hidden">
-            <div className="px-6 sm:px-8 py-5 border-b border-black/[0.06] flex flex-wrap items-center justify-between gap-3">
+            <div className="px-5 sm:px-8 py-4 sm:py-5 border-b border-black/[0.06] flex flex-wrap items-start sm:items-center justify-between gap-2 sm:gap-3">
               <div>
-                <p className="text-[12.5px] uppercase tracking-[0.16em] text-accent">
+                <p className="text-[11.5px] sm:text-[12.5px] uppercase tracking-[0.16em] text-accent">
                   {product.label} insurance
                 </p>
-                <h3 className="mt-1 font-display text-[20px] sm:text-[22px] tracking-tight text-trust">
+                <h3 className="mt-1 font-display text-[18px] sm:text-[22px] tracking-tight text-trust">
                   {product.tag}
                 </h3>
               </div>
-              <div className="flex items-center gap-2 text-[12.5px] text-muted">
+              <div className="flex items-center gap-2 text-[12px] sm:text-[12.5px] text-muted">
                 <span className="inline-flex h-2 w-2 rounded-full bg-success" />
-                Live quotes · refreshed seconds ago
+                Live quotes · refreshed
               </div>
             </div>
 
@@ -292,7 +292,7 @@ export function Comparison() {
               </motion.div>
             </AnimatePresence>
 
-            <div className="px-6 sm:px-8 py-4 border-t border-black/[0.06] flex flex-wrap items-center justify-between gap-2 text-[13px] text-muted">
+            <div className="px-5 sm:px-8 py-4 border-t border-black/[0.06] flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-2 text-[12.5px] sm:text-[13px] text-muted">
               <span>
                 Showing 3 of 24 plans. Recommendation is based on your profile,
                 not paid placement.
@@ -332,10 +332,9 @@ function PlanCard({
   return (
     <div
       className={clsx(
-        "relative p-6 sm:p-7 group lift",
-        !isLast && "md:border-r border-black/[0.06]",
-        plan.recommended &&
-          "bg-gradient-to-b from-[#F4F8FF] to-white",
+        "relative p-5 sm:p-7 group lift",
+        !isLast && "border-b md:border-b-0 md:border-r border-black/[0.06]",
+        plan.recommended && "bg-gradient-to-b from-[#F4F8FF] to-white",
       )}
     >
       {plan.badge && (

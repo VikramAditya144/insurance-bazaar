@@ -96,7 +96,7 @@ const PRODUCTS: Product[] = [
 
 export function Products() {
   return (
-    <section id="products" className="relative py-24 sm:py-32">
+    <section id="products" className="relative py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Products"
@@ -115,7 +115,7 @@ export function Products() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-3xl bg-canvas border border-black/[0.05] px-6 sm:px-8 py-5">
+        <div className="mt-10 sm:mt-12 flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-4 rounded-2xl sm:rounded-3xl bg-canvas border border-black/[0.05] px-5 sm:px-8 py-5">
           <div className="flex items-center gap-3">
             <span
               aria-hidden
@@ -191,7 +191,7 @@ function ProductCard({
       >
         {/* Copy */}
         <div
-          className={`relative p-7 sm:p-9 flex flex-col ${
+          className={`relative p-6 sm:p-8 lg:p-9 flex flex-col ${
             isWide ? "md:col-span-7" : ""
           }`}
         >
@@ -218,10 +218,10 @@ function ProductCard({
           </div>
 
           <h3
-            className={`mt-6 font-display tracking-tightest leading-[1.05] ${
+            className={`mt-5 sm:mt-6 font-display tracking-tightest leading-[1.05] ${
               isWide
-                ? "text-[32px] sm:text-[40px]"
-                : "text-[26px] sm:text-[30px]"
+                ? "text-[28px] sm:text-[36px] lg:text-[40px]"
+                : "text-[24px] sm:text-[28px] lg:text-[30px]"
             }`}
           >
             {product.headline}
@@ -259,28 +259,30 @@ function ProductCard({
 
           {/* Stats row */}
           <dl
-            className={`mt-6 grid ${
-              product.stats.length === 3 ? "grid-cols-3" : "grid-cols-2"
-            } gap-3`}
+            className={`mt-5 sm:mt-6 grid ${
+              product.stats.length === 3
+                ? "grid-cols-3 gap-2 sm:gap-3"
+                : "grid-cols-2 gap-3"
+            }`}
           >
             {product.stats.map((s) => (
               <div
                 key={s.label}
-                className={`rounded-2xl px-3 py-3 border ${
+                className={`rounded-xl sm:rounded-2xl px-2.5 sm:px-3 py-2.5 sm:py-3 border ${
                   isDark
                     ? "bg-white/[0.04] border-white/10"
                     : "bg-canvas border-black/[0.05]"
                 }`}
               >
                 <dt
-                  className={`font-display text-[20px] leading-none tracking-tighter ${
+                  className={`font-display text-[16px] sm:text-[20px] leading-none tracking-tighter ${
                     isDark ? "text-white" : "text-trust"
                   }`}
                 >
                   {s.value}
                 </dt>
                 <dd
-                  className={`mt-1.5 text-[11px] uppercase tracking-[0.14em] ${
+                  className={`mt-1.5 text-[10px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.14em] ${
                     isDark ? "text-white/55" : "text-muted"
                   }`}
                 >
@@ -290,10 +292,10 @@ function ProductCard({
             ))}
           </dl>
 
-          <div className="mt-auto pt-7 flex items-center justify-between">
+          <div className="mt-auto pt-6 sm:pt-7 flex flex-wrap items-center gap-3 justify-between">
             <a
               href="#"
-              className={`inline-flex items-center gap-1.5 text-[13.5px] font-medium tracking-tight transition-colors ${
+              className={`inline-flex items-center gap-1.5 text-[13px] sm:text-[13.5px] font-medium tracking-tight transition-colors ${
                 isDark
                   ? "text-white hover:text-accent"
                   : "text-trust hover:text-accent"
@@ -318,7 +320,7 @@ function ProductCard({
             </a>
             <a
               href="#"
-              className={`inline-flex items-center gap-1 rounded-full px-3 h-8 text-[12px] transition-colors ${
+              className={`inline-flex items-center gap-1 rounded-full px-3 h-8 text-[12px] tracking-tight transition-colors ${
                 isDark
                   ? "bg-white text-trust hover:bg-white/90"
                   : "bg-trust text-white hover:bg-trust/90"

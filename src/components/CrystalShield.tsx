@@ -13,7 +13,7 @@ export function CrystalShield() {
   return (
     <div
       aria-hidden
-      className="relative mx-auto aspect-square w-full max-w-[560px]"
+      className="relative mx-auto aspect-square w-full max-w-[360px] sm:max-w-[460px] lg:max-w-[560px]"
     >
       {/* Aurora — flowing color fields behind the shield */}
       <div className="absolute inset-0">

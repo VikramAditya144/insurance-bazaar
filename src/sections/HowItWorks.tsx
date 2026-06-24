@@ -37,7 +37,7 @@ export function HowItWorks() {
   const lineHeight = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
 
   return (
-    <section id="how" className="relative py-24 sm:py-32">
+    <section id="how" className="relative py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="How it works"
@@ -55,9 +55,9 @@ export function HowItWorks() {
           className="relative mt-20 mx-auto max-w-5xl"
         >
           {/* Vertical rail */}
-          <div className="absolute left-6 sm:left-1/2 top-0 bottom-0 -translate-x-1/2 w-px bg-black/[0.08]" />
+          <div className="absolute left-5 sm:left-1/2 top-0 bottom-0 -translate-x-1/2 w-px bg-black/[0.08]" />
           <motion.div
-            className="absolute left-6 sm:left-1/2 top-0 -translate-x-1/2 w-px bg-gradient-to-b from-accent to-trust origin-top"
+            className="absolute left-5 sm:left-1/2 top-0 -translate-x-1/2 w-px bg-gradient-to-b from-accent to-trust origin-top"
             style={{ height: lineHeight }}
           />
 
@@ -86,11 +86,11 @@ function Step({
   const reverse = index % 2 === 1;
 
   return (
-    <li className="relative grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-12 items-center">
+    <li className="relative grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-12 items-center">
       {/* Node */}
       <span
         aria-hidden
-        className="absolute left-6 sm:left-1/2 top-0 -translate-x-1/2 -translate-y-1 z-10"
+        className="absolute left-5 sm:left-1/2 top-0 -translate-x-1/2 -translate-y-1 z-10"
       >
         <span className="block h-3 w-3 rounded-full bg-trust ring-4 ring-white shadow-[0_0_0_6px_rgba(0,122,255,0.10)]" />
       </span>
@@ -101,15 +101,15 @@ function Step({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-        className={`pl-14 sm:pl-0 ${reverse ? "sm:order-2 sm:pl-12" : "sm:pr-12 sm:text-right"}`}
+        className={`pl-12 sm:pl-0 ${reverse ? "sm:order-2 sm:pl-12" : "sm:pr-12 sm:text-right"}`}
       >
-        <p className="text-[12.5px] uppercase tracking-[0.18em] text-accent">
+        <p className="text-[11.5px] sm:text-[12.5px] uppercase tracking-[0.18em] text-accent">
           Step {step.n}
         </p>
-        <h3 className="mt-3 font-display text-[28px] sm:text-[34px] leading-tight tracking-tightest text-trust">
+        <h3 className="mt-2.5 sm:mt-3 font-display text-[24px] sm:text-[34px] leading-tight tracking-tightest text-trust">
           {step.title}
         </h3>
-        <p className="mt-3 text-[16px] leading-relaxed text-muted max-w-md sm:inline-block">
+        <p className="mt-2.5 sm:mt-3 text-[15px] sm:text-[16px] leading-relaxed text-muted max-w-md sm:inline-block">
           {step.blurb}
         </p>
       </motion.div>
@@ -120,9 +120,9 @@ function Step({
         whileInView={{ opacity: 1, y: 0, scale: 1 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.05 }}
-        className={`pl-14 sm:pl-0 ${reverse ? "sm:order-1" : ""}`}
+        className={`pl-12 sm:pl-0 ${reverse ? "sm:order-1" : ""}`}
       >
-        <div className="relative rounded-[24px] bg-white border border-black/[0.06] shadow-card p-5">
+        <div className="relative rounded-[20px] sm:rounded-[24px] bg-white border border-black/[0.06] shadow-card p-4 sm:p-5">
           <div className="absolute -inset-px rounded-[24px] pointer-events-none bg-gradient-to-b from-white/40 to-transparent" />
           <div className="relative">{step.mock}</div>
         </div>

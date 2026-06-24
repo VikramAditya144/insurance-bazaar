@@ -104,7 +104,7 @@ export function Trust() {
   return (
     <section
       id="trust"
-      className="relative py-24 sm:py-32 bg-trust text-white overflow-hidden"
+      className="relative py-16 sm:py-24 lg:py-32 bg-trust text-white overflow-hidden"
     >
       {/* Subtle aurora */}
       <div
@@ -143,7 +143,7 @@ export function Trust() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.7, delay: 0.05 }}
-            className="mt-4 font-display text-[40px] sm:text-[56px] lg:text-[64px] leading-[1.02] tracking-tightest"
+            className="mt-4 font-display text-[34px] sm:text-[52px] lg:text-[64px] leading-[1.04] sm:leading-[1.02] tracking-tightest"
           >
             Trust isn't a badge.
             <br />
@@ -203,12 +203,12 @@ export function Trust() {
           ].map(([metric, label]) => (
             <div
               key={label}
-              className="bg-trust/95 px-6 py-7 text-center"
+              className="bg-trust/95 px-4 sm:px-6 py-6 sm:py-7 text-center"
             >
-              <p className="font-display text-[34px] sm:text-[40px] leading-none tracking-tighter">
+              <p className="font-display text-[28px] sm:text-[40px] leading-none tracking-tighter">
                 {metric}
               </p>
-              <p className="mt-2 text-[12.5px] uppercase tracking-[0.16em] text-white/60">
+              <p className="mt-2 text-[11px] sm:text-[12.5px] uppercase tracking-[0.16em] text-white/60">
                 {label}
               </p>
             </div>

@@ -41,7 +41,7 @@ export function Testimonials() {
   return (
     <section
       id="experience"
-      className="relative py-24 sm:py-32 bg-canvas overflow-hidden"
+      className="relative py-16 sm:py-24 lg:py-32 bg-canvas overflow-hidden"
     >
       <div
         aria-hidden
@@ -59,21 +59,21 @@ export function Testimonials() {
           description="A small selection from 2.1M policyholders. We don't pay for testimonials — we earn them."
         />
 
-        <div className="mt-16 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6">
+        <div className="mt-14 sm:mt-16 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-5 lg:gap-6">
           {/* Hero quote */}
           <motion.figure
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-7 relative rounded-[28px] bg-white border border-black/[0.05] shadow-card p-8 sm:p-10 lift"
+            className="sm:col-span-12 lg:col-span-7 relative rounded-[24px] sm:rounded-[28px] bg-white border border-black/[0.05] shadow-card p-6 sm:p-10 lift"
           >
-            <Quote className="absolute top-6 left-7 h-10 w-10 text-accent/15" />
-            <blockquote className="relative font-display text-[24px] sm:text-[30px] leading-[1.25] tracking-tight text-trust">
+            <Quote className="absolute top-5 sm:top-6 left-5 sm:left-7 h-8 w-8 sm:h-10 sm:w-10 text-accent/15" />
+            <blockquote className="relative font-display text-[20px] sm:text-[28px] lg:text-[30px] leading-[1.3] sm:leading-[1.25] tracking-tight text-trust">
               &ldquo;{HERO_QUOTE.body}&rdquo;
             </blockquote>
 
-            <figcaption className="mt-8 flex items-center justify-between gap-4 flex-wrap">
+            <figcaption className="mt-6 sm:mt-8 flex items-center justify-between gap-3 sm:gap-4 flex-wrap">
               <div className="flex items-center gap-3">
                 <Avatar initials="AI" tone="accent" size={44} />
                 <div>
@@ -102,9 +102,9 @@ export function Testimonials() {
               ease: [0.22, 1, 0.36, 1],
               delay: 0.06,
             }}
-            className="lg:col-span-5 grid grid-rows-2 gap-5 lg:gap-6"
+            className="sm:col-span-12 lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 lg:grid-rows-2 gap-4 sm:gap-5 lg:gap-6"
           >
-            <div className="rounded-[28px] bg-trust text-white p-8 shadow-card lift relative overflow-hidden">
+            <div className="rounded-[24px] sm:rounded-[28px] bg-trust text-white p-6 sm:p-8 shadow-card lift relative overflow-hidden">
               <div
                 aria-hidden
                 className="absolute -top-10 -right-10 h-48 w-48 rounded-full"
@@ -116,7 +116,7 @@ export function Testimonials() {
               <p className="text-[12.5px] uppercase tracking-[0.18em] text-white/55">
                 Net Promoter Score
               </p>
-              <p className="mt-4 font-display text-[68px] leading-none tracking-tighter">
+              <p className="mt-4 font-display text-[56px] sm:text-[68px] leading-none tracking-tighter">
                 72
               </p>
               <p className="mt-3 text-[14px] text-white/65 max-w-xs">
@@ -124,12 +124,12 @@ export function Testimonials() {
               </p>
             </div>
 
-            <div className="rounded-[28px] bg-white border border-black/[0.05] shadow-card p-8 lift">
+            <div className="rounded-[24px] sm:rounded-[28px] bg-white border border-black/[0.05] shadow-card p-6 sm:p-8 lift">
               <p className="text-[12.5px] uppercase tracking-[0.18em] text-accent">
                 Verified reviews
               </p>
               <div className="mt-3 flex items-baseline gap-3">
-                <p className="font-display text-[52px] leading-none tracking-tighter text-trust">
+                <p className="font-display text-[44px] sm:text-[52px] leading-none tracking-tighter text-trust">
                   4.9
                 </p>
                 <Stars />
@@ -152,7 +152,7 @@ export function Testimonials() {
                 ease: [0.22, 1, 0.36, 1],
                 delay: 0.05 + i * 0.05,
               }}
-              className="lg:col-span-3 rounded-[24px] bg-white border border-black/[0.05] shadow-card p-6 lift"
+              className="sm:col-span-6 lg:col-span-3 rounded-[20px] sm:rounded-[24px] bg-white border border-black/[0.05] shadow-card p-5 sm:p-6 lift"
             >
               <Stars small />
               <blockquote className="mt-3 text-[14.5px] leading-relaxed text-trust/85">

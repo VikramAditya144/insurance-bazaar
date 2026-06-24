@@ -5,9 +5,9 @@ import { Button } from "@/components/Button";
 
 export function FinalCTA() {
   return (
-    <section id="get-insured" className="relative py-24 sm:py-32">
+    <section id="get-insured" className="relative py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[36px] bg-trust text-white">
+        <div className="relative overflow-hidden rounded-[28px] sm:rounded-[36px] bg-trust text-white">
           {/* Aurora background */}
           <div
             aria-hidden
@@ -52,7 +52,7 @@ export function FinalCTA() {
             }}
           />
 
-          <div className="relative px-6 sm:px-12 lg:px-20 py-20 sm:py-28 text-center">
+          <div className="relative px-5 sm:px-12 lg:px-20 py-16 sm:py-24 lg:py-28 text-center">
             <motion.div
               initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -69,7 +69,7 @@ export function FinalCTA() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.08 }}
-              className="mt-6 mx-auto max-w-3xl font-display text-[44px] sm:text-[64px] lg:text-[80px] leading-[0.98] tracking-tightest"
+              className="mt-6 mx-auto max-w-3xl font-display text-[36px] xs:text-[44px] sm:text-[60px] lg:text-[80px] leading-[1] sm:leading-[0.98] tracking-tightest"
             >
               Protection starts with
               <br />
@@ -81,7 +81,7 @@ export function FinalCTA() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.16 }}
-              className="mt-6 mx-auto max-w-xl text-[17px] sm:text-[19px] text-white/65 leading-relaxed"
+              className="mt-5 sm:mt-6 mx-auto max-w-xl text-[15.5px] sm:text-[19px] text-white/65 leading-relaxed"
             >
               Find the right insurance policy in minutes, not days. We&apos;ll do
               the comparing. You decide. We&apos;ll handle the rest.
@@ -92,13 +92,13 @@ export function FinalCTA() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.24 }}
-              className="mt-10 flex flex-wrap items-center justify-center gap-3"
+              className="mt-9 sm:mt-10 flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-center gap-3"
             >
               <Button
                 href="#compare"
                 size="lg"
                 variant="primary"
-                className="!bg-white !text-trust hover:!shadow-[0_18px_50px_-16px_rgba(255,255,255,0.4)]"
+                className="!bg-white !text-trust hover:!shadow-[0_18px_50px_-16px_rgba(255,255,255,0.4)] w-full sm:w-auto justify-center"
               >
                 Get insured in 60 seconds
               </Button>
@@ -107,7 +107,7 @@ export function FinalCTA() {
                 size="lg"
                 variant="ghost"
                 arrow={false}
-                className="!text-white border border-white/15 hover:!bg-white/10"
+                className="!text-white border border-white/15 hover:!bg-white/10 w-full sm:w-auto justify-center"
               >
                 Explore products
               </Button>

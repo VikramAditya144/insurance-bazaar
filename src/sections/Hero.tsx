@@ -14,7 +14,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden pt-28 sm:pt-36 lg:pt-40 pb-20 sm:pb-28"
+      className="relative overflow-hidden pt-24 sm:pt-32 lg:pt-40 pb-16 sm:pb-24 lg:pb-28"
     >
       {/* Page background wash */}
       <div
@@ -67,7 +67,7 @@ export function Hero() {
                 ease: [0.22, 1, 0.36, 1],
                 delay: 0.05,
               }}
-              className="mt-6 font-display text-[44px] sm:text-[64px] lg:text-[80px] leading-[0.98] tracking-tightest text-trust"
+              className="mt-6 font-display text-[38px] xs:text-[44px] sm:text-[60px] lg:text-[80px] leading-[1] sm:leading-[0.98] tracking-tightest text-trust"
             >
               Insurance{" "}
               <span className="text-gradient-trust">made&nbsp;beautifully</span>{" "}
@@ -82,7 +82,7 @@ export function Hero() {
                 ease: [0.22, 1, 0.36, 1],
                 delay: 0.18,
               }}
-              className="mt-6 max-w-xl text-[17px] sm:text-[19px] leading-relaxed text-muted"
+              className="mt-5 sm:mt-6 max-w-xl text-[16px] sm:text-[19px] leading-relaxed text-muted"
             >
               Compare policies, find the best price, and get insured in under
               60&nbsp;seconds. Zero spam. Total transparency. One trusted home
@@ -97,9 +97,14 @@ export function Hero() {
                 ease: [0.22, 1, 0.36, 1],
                 delay: 0.28,
               }}
-              className="mt-8 flex flex-wrap gap-3"
+              className="mt-7 sm:mt-8 flex flex-col sm:flex-row flex-wrap gap-3"
             >
-              <Button href="#compare" size="lg" variant="primary">
+              <Button
+                href="#compare"
+                size="lg"
+                variant="primary"
+                className="w-full sm:w-auto justify-center"
+              >
                 Get insured in 60 seconds
               </Button>
               <Button
@@ -107,6 +112,7 @@ export function Hero() {
                 size="lg"
                 variant="secondary"
                 arrow={false}
+                className="w-full sm:w-auto justify-center"
               >
                 Compare plans
               </Button>
@@ -175,7 +181,7 @@ function FloatingCards() {
         initial={{ opacity: 0, y: 24, x: -8 }}
         animate={{ opacity: 1, y: 0, x: 0 }}
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.5 }}
-        className="hidden sm:block absolute left-[-4%] top-[12%] z-20"
+        className="hidden lg:block absolute left-[-4%] top-[12%] z-20"
       >
         <div className="glass rounded-2xl shadow-glass px-4 py-3 w-[230px] animate-float-y-slow">
           <div className="flex items-center gap-3">
@@ -207,7 +213,7 @@ function FloatingCards() {
         initial={{ opacity: 0, y: 24, x: 8 }}
         animate={{ opacity: 1, y: 0, x: 0 }}
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.65 }}
-        className="hidden sm:block absolute right-[-2%] top-[6%] z-20"
+        className="hidden lg:block absolute right-[-2%] top-[6%] z-20"
       >
         <div className="glass rounded-2xl shadow-glass px-4 py-3 w-[240px] animate-float-y">
           <div className="flex items-center gap-3">
@@ -244,7 +250,7 @@ function FloatingCards() {
         initial={{ opacity: 0, y: -16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.8 }}
-        className="hidden sm:block absolute right-[2%] bottom-[10%] z-20"
+        className="hidden lg:block absolute right-[2%] bottom-[10%] z-20"
       >
         <div className="glass rounded-2xl shadow-glass px-4 py-3 w-[220px] animate-float-y-slow">
           <div className="flex items-center gap-3">
@@ -272,7 +278,7 @@ function FloatingCards() {
         initial={{ opacity: 0, y: -16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.95 }}
-        className="hidden sm:block absolute left-[2%] bottom-[6%] z-20"
+        className="hidden lg:block absolute left-[2%] bottom-[6%] z-20"
       >
         <div className="glass rounded-2xl shadow-glass px-4 py-3 w-[210px] animate-float-y">
           <div className="flex items-center gap-3">

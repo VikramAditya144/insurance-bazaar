@@ -42,7 +42,7 @@ export function SectionHeading({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-80px" }}
         transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.05 }}
-        className="mt-4 font-display text-[40px] sm:text-[52px] lg:text-[64px] leading-[1.02] tracking-tightest text-trust"
+        className="mt-4 font-display text-[32px] xs:text-[36px] sm:text-[48px] lg:text-[64px] leading-[1.06] sm:leading-[1.02] tracking-tightest text-trust"
       >
         {title}
       </motion.h2>
@@ -52,7 +52,7 @@ export function SectionHeading({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.12 }}
-          className="mt-5 text-[17px] sm:text-[19px] leading-relaxed text-muted"
+          className="mt-4 sm:mt-5 text-[15.5px] sm:text-[19px] leading-relaxed text-muted px-2 sm:px-0"
         >
           {description}
         </motion.p>

@@ -66,7 +66,7 @@ export function Footer() {
               "radial-gradient(60% 80% at 50% 0%, #F3F7FF 0%, #FFFFFF 70%)",
           }}
         />
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-20 pb-14">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20 pb-12 sm:pb-14">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -76,7 +76,7 @@ export function Footer() {
           >
             <div className="lg:col-span-7">
               <Logo />
-              <p className="mt-6 font-display text-[28px] sm:text-[36px] leading-[1.1] tracking-tightest text-trust max-w-2xl">
+              <p className="mt-6 font-display text-[24px] sm:text-[32px] lg:text-[36px] leading-[1.15] sm:leading-[1.1] tracking-tightest text-trust max-w-2xl">
                 Insurance should feel{" "}
                 <span className="text-muted/70">calm, clear, and quiet.</span>
               </p>
@@ -101,7 +101,7 @@ export function Footer() {
 
             <div className="lg:col-span-5">
               {/* Newsletter card */}
-              <div className="rounded-3xl bg-white border border-black/[0.06] shadow-card p-6 sm:p-7">
+              <div className="rounded-2xl sm:rounded-3xl bg-white border border-black/[0.06] shadow-card p-5 sm:p-7">
                 <p className="text-[12px] uppercase tracking-[0.18em] text-accent">
                   Quiet newsletter
                 </p>
@@ -126,11 +126,11 @@ export function Footer() {
                       type="email"
                       required
                       placeholder="you@elsewhere.com"
-                      className="w-full h-12 rounded-full bg-canvas border border-black/[0.06] pl-4 pr-32 text-[14px] text-trust placeholder:text-muted/70 focus:outline-none focus:border-accent/40 focus:ring-4 focus:ring-accent/10 transition-all"
+                      className="w-full h-12 rounded-full bg-canvas border border-black/[0.06] pl-4 pr-[110px] sm:pr-32 text-[13.5px] sm:text-[14px] text-trust placeholder:text-muted/70 focus:outline-none focus:border-accent/40 focus:ring-4 focus:ring-accent/10 transition-all"
                     />
                     <button
                       type="submit"
-                      className="absolute right-1.5 top-1.5 h-9 px-4 rounded-full bg-trust text-white text-[13px] font-medium hover:shadow-pill transition-shadow"
+                      className="absolute right-1.5 top-1.5 h-9 px-3.5 sm:px-4 rounded-full bg-trust text-white text-[12.5px] sm:text-[13px] font-medium hover:shadow-pill transition-shadow"
                     >
                       Subscribe
                     </button>
@@ -142,7 +142,7 @@ export function Footer() {
                   <p className="text-[12px] uppercase tracking-[0.18em] text-muted">
                     Get the app
                   </p>
-                  <div className="mt-3 grid grid-cols-2 gap-2.5">
+                  <div className="mt-3 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 gap-2.5">
                     <AppBadge store="apple" />
                     <AppBadge store="google" />
                   </div>
@@ -156,8 +156,8 @@ export function Footer() {
       <div className="hairline" />
 
       {/* Link columns */}
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 lg:gap-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-y-8 gap-x-6 sm:gap-8 lg:gap-10">
           {GROUPS.map((g) => (
             <div key={g.title}>
               <h4 className="text-[12px] uppercase tracking-[0.18em] text-trust/55">

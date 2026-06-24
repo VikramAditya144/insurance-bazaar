@@ -78,7 +78,7 @@ const ITEMS = [
 
 export function Why() {
   return (
-    <section id="why" className="relative py-24 sm:py-32 bg-canvas">
+    <section id="why" className="relative py-16 sm:py-24 lg:py-32 bg-canvas">
       <div
         aria-hidden
         className="absolute inset-x-0 top-0 h-px hairline"
@@ -107,7 +107,7 @@ export function Why() {
                 ease: [0.22, 1, 0.36, 1],
                 delay: i * 0.08,
               }}
-              className="group relative rounded-[28px] bg-white border border-black/[0.05] p-8 lift hover:shadow-cardHover shadow-card overflow-hidden"
+              className="group relative rounded-[24px] sm:rounded-[28px] bg-white border border-black/[0.05] p-6 sm:p-8 lift hover:shadow-cardHover shadow-card overflow-hidden"
             >
               <div
                 aria-hidden
@@ -122,16 +122,16 @@ export function Why() {
                 {item.icon}
               </div>
 
-              <h3 className="mt-6 font-display text-[22px] tracking-tight text-trust">
+              <h3 className="mt-5 sm:mt-6 font-display text-[20px] sm:text-[22px] tracking-tight text-trust">
                 {item.title}
               </h3>
-              <p className="mt-3 text-[15px] leading-relaxed text-muted">
+              <p className="mt-3 text-[14.5px] sm:text-[15px] leading-relaxed text-muted">
                 {item.blurb}
               </p>
 
-              <div className="mt-8 flex items-end justify-between">
+              <div className="mt-7 sm:mt-8 flex items-end justify-between">
                 <div>
-                  <p className="font-display text-[38px] leading-none tracking-tighter text-trust">
+                  <p className="font-display text-[32px] sm:text-[38px] leading-none tracking-tighter text-trust">
                     {item.metric}
                   </p>
                   <p className="mt-1 text-[12.5px] uppercase tracking-[0.16em] text-muted">
